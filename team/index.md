@@ -86,6 +86,7 @@ Joined lab since Spring 2026
 
 
 
+<!--
 {% capture text %}
 
 I am currently a graduate student in the Healthcare Systems Engineering (HSE) program. I have prior experience with Python and machine learning, and I am particularly interested in how wearable smart devices can be used to study and improve mobility in patients with Parkinson’s disease. 
@@ -105,6 +106,7 @@ Joined lab since Spring 2026
   style="bare"
   text=text
 %}
+-->
 
 
 
@@ -405,8 +407,9 @@ Major in Computer Engineering and minor in Data Science and Music, P.C. Rossin C
 ## Lab Alumni
 
 
-**Undergraduate Students**
+**Students**
 
+- Zixuan Liu, MS student, Lehigh University, with us from Spring to Fall 2026, independent study credits
 
-- Phillip Kim '29, Lehigh University, with us from Fall 2025 to Summer 2026, Research Topic: _"Understanding Effects of Virtual Reality on Gait using Electromyography Sensors"_, poster presentation at Research Expo Lehigh University, 2026
+- Phillip Kim'29, UG, Lehigh University, with us from Fall 2025 to Summer 2026, Research Topic: _"Understanding Effects of Virtual Reality on Gait using Electromyography Sensors"_, poster presentation at Research Expo Lehigh University, 2026
 
